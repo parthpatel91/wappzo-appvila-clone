@@ -1,0 +1,698 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f8f8;
+}
+
+
+/* Hero Section */
+
+
+.hero {
+    background-color: #ff647e;
+    color: white;
+}
+
+/* Navbar */
+
+.navbar {
+    padding: 0;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.navbar-brand img {
+    height: 75px;
+    width: 75px;
+    object-fit: contain;
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 13px;
+    margin: 0 7px;
+}
+
+.get-btn {
+    border: 1px solid white;
+    color: white;
+    padding: 7px 25px;
+    font-size: 13px;
+}
+
+
+
+/* Hero Content */
+
+.hero-content {
+    min-height: 55vh;
+}
+
+.hero-content h1 {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.hero-content p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* App Store Buttons */
+
+.store-btn {
+    background: white;
+    color: #d76b7e;
+    border: 1px solid white;
+    padding: 8px 17px;
+    font-size: 13px;
+    margin-right: 8px;
+}
+
+
+/* Mobile Image */
+
+.phone-img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* Features Section */
+
+
+.features {
+    padding: 60px 0;
+    background-color: #f8f8f8;
+}
+
+/* Section Heading */
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading span {
+    color: #ff647e;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    color: #081828;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-top: 8px;
+}
+
+.section-heading p {
+    color: #888;
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* Feature Card */
+
+.feature-card {
+    background-color: white;
+    padding: 20px;
+    height: 100%;
+    border: 1px solid #f1f1f1;
+}
+
+/* Icon Box */
+
+.icon-box {
+    width: 36px;
+    height: 36px;
+    background-color: #ff647e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    margin-bottom: 17px;
+    font-size: 14px;
+}
+
+.icon-box img {
+    width: 22px;
+    height: 22px;
+    filter: brightness(0) invert(1);
+}
+
+/* Card Content */
+
+.feature-card h5 {
+    font-size: 12px;
+    font-weight: bold;
+    color: #081828;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #888;
+    font-size: 10px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+
+/* Statistics Section */
+
+
+.stats-section {
+    background-color: #fa637d;
+    color: #ffffff;
+    padding: 105px 15px;
+    min-height: 370px;
+    display: flex;
+    align-items: center;
+}
+
+.stats-heading {
+    margin-bottom: 38px;
+}
+
+.stats-heading h2 {
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.stats-heading p {
+    font-size: 13px;
+    color: #ffe5e9;
+    margin-bottom: 0;
+}
+
+.stats-row {
+    max-width: 750px;
+    margin: auto;
+}
+
+.stat-item h3 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.stat-item p {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* Pricing Section */
+
+.pricing-section {
+    padding: 65px 0 25px;
+}
+
+/* Heading */
+
+.pricing-heading {
+    margin-bottom: 65px;
+}
+
+.section-label {
+    display: block;
+    color: #f27c91;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.pricing-heading h1 {
+    color: #091a2a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.pricing-heading p {
+    color: #999999;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Pricing Card */
+
+.pricing-card {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+
+/* Card Top */
+
+.card-top {
+    padding: 20px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.card-top h5 {
+    color: #192b3b;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.card-top p {
+    color: #999999;
+    font-size: 12px;
+    line-height: 1.6;
+    min-height: 38px;
+    margin-bottom: 18px;
+}
+
+/* Price */
+
+.price {
+    color: #091a2a;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.price span {
+    color: #999999;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    background: #091a2a;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 11px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    box-shadow: none;
+    outline: none;
+    transition: none;
+}
+
+
+/* Card Bottom */
+
+.card-bottom {
+    padding: 20px;
+}
+
+.card-bottom h6 {
+    color: #263746;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.card-bottom ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.card-bottom ul li {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #999999;
+    font-size: 12px;
+    margin-bottom: 13px;
+}
+
+.card-bottom ul li:last-child {
+    margin-bottom: 0;
+}
+
+.card-bottom ul li i {
+    color: #ef9aaa;
+    font-size: 13px;
+}
+
+
+.card-bottom img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+
+/* Purchase Section */
+
+.purchasing-section {
+    width: 100%;
+    padding: 70px 15px;
+    text-align: center;
+    background-color: #fa637d;
+    color: white;
+}
+
+.purchasing-heading h2 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.purchasing-section p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.purchase-button {
+    width: 200px;
+    max-width: 100%;
+    background: #ffffff;
+    color: rgb(243, 100, 124);
+    border: none;
+    border-radius: 5px;
+    padding: 13px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: none;
+    outline: none;
+    transition: none;
+    cursor: pointer;
+}
+
+/* Footer Section */
+
+.footer-section {
+    background-color: #081827;
+    color: #ffffff;
+    padding: 80px 0;
+    border-top: 2px solid #fa637d;
+}
+
+.social-links img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+
+.logo-icon {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-icon .bi-hexagon-fill {
+    color: #ffffff;
+    font-size: 35px;
+}
+
+.logo-inner {
+    position: absolute;
+    color: #081827;
+    font-size: 20px;
+}
+
+.footer-description {
+    color: #c1c9d0;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 300px;
+    margin-bottom: 22px;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 35px;
+}
+
+.social-links a {
+    color: #c1c9d0;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-copyright p {
+    color: #c1c9d0;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.footer-links h5 {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 27px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    color: #c1c9d0;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+
+
+
+
+/* Responsive Design */
+
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 5px 0;
+    }
+
+    .navbar-brand img {
+        height: 65px;
+        width: 65px;
+    }
+
+    /* Hero */
+
+    .hero-content {
+        min-height: auto;
+        text-align: center;
+        padding: 30px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+
+    .phone-img {
+        max-width: 140px;
+    }
+
+    .phone-container {
+        margin-top: 25px;
+    }
+
+    .store-btn {
+        margin-bottom: 8px;
+    }
+
+    /* Features */
+
+    .features {
+        padding: 40px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .section-heading p br {
+        display: none;
+    }
+
+    .feature-card {
+        padding: 18px;
+    }
+
+    /* Statistics */
+
+    .stats-section {
+        padding: 70px 15px;
+    }
+
+    .stats-heading h2 {
+        font-size: 24px;
+    }
+
+    .stats-heading p {
+        line-height: 1.7;
+    }
+
+    .stat-item {
+        margin-top: 30px;
+    }
+
+    .pricing-section {
+        padding: 50px 0;
+    }
+
+    .pricing-heading {
+        margin-bottom: 40px;
+    }
+
+    .purchasing-section {
+        padding: 55px 15px;
+    }
+
+    .purchasing-heading h2 {
+        font-size: 27px;
+    }
+
+    .purchasing-section p {
+        font-size: 14px;
+    }
+
+    .footer-section {
+        padding: 60px 0;
+    }
+
+    .footer-about {
+        margin-bottom: 45px;
+    }
+
+    .footer-links {
+        margin-bottom: 30px;
+    }
+
+}
+
+/* Mobile Devices */
+
+
+@media (max-width: 480px) {
+
+    .stats-heading h2 {
+        font-size: 21px;
+    }
+
+    .stat-item h3 {
+        font-size: 27px;
+    }
+
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .pricing-heading h1 {
+        font-size: 26px;
+    }
+
+    .pricing-heading p {
+        padding: 0 15px;
+    }
+
+    .pricing-section {
+        padding: 45px 0;
+    }
+
+    .card-top {
+        padding: 22px;
+    }
+
+    .card-bottom {
+        padding: 22px;
+    }
+
+    .purchasing-section {
+        padding: 40px 15px;
+    }
+
+    .purchasing-heading h2 {
+        font-size: 23px;
+    }
+
+    .purchasing-section p {
+        font-size: 13px;
+    }
+
+    .purchasing-section br {
+        display: none;
+    }
+
+    .purchase-button {
+        width: 100%;
+        max-width: 250px;
+    }
+
+
+    .footer-section {
+        padding: 45px 0;
+    }
+
+    .footer-about {
+        margin-bottom: 40px;
+    }
+
+    .footer-links {
+        margin-bottom: 30px;
+    }
+
+    .footer-links h5 {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .footer-links ul li a {
+        font-size: 12px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+
+    .social-links {
+        margin-bottom: 25px;
+    }
+
+}
